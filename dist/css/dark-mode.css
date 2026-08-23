@@ -1,0 +1,134 @@
+/* Dark mode overrides for Student Management System */
+:root {
+  --bg: #111;
+  --panel-bg: #181818;
+  --panel-heading-bg: #212121;
+  --navbar-bg: #1b1b1b;
+  --sidebar-bg: #151515;
+  --text: #e6e6e6;
+  --muted: #aaaaaa;
+  --border: #333333;
+  --link: #8ab4ff;
+  --btn-primary-bg: #2a6fd1;
+  --btn-primary-border: #2359a0;
+  --input-bg: #1d1d1d;
+  --input-border: #333333;
+}
+
+.dark-theme,
+.dark-theme body {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .navbar-default {
+  background-color: var(--navbar-bg) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-theme .navbar-default .navbar-brand,
+.dark-theme .navbar-default .nav>li>a,
+.dark-theme .navbar-default .navbar-btn,
+.dark-theme .navbar-default .navbar-text {
+  color: var(--text) !important;
+}
+
+.dark-theme .navbar-default .navbar-brand:hover,
+.dark-theme .navbar-default .nav>li>a:hover,
+.dark-theme .navbar-default .navbar-btn:hover {
+  color: #ffffff !important;
+}
+
+.dark-theme .sidebar {
+  background-color: var(--sidebar-bg) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-theme .sidebar .nav>li>a {
+  color: var(--text) !important;
+}
+
+.dark-theme .sidebar .nav>li>a:hover,
+.dark-theme .sidebar .nav>li>a:focus {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+.dark-theme .panel,
+.dark-theme .panel-default,
+.dark-theme .panel-body {
+  background-color: var(--panel-bg) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .panel-heading {
+  background-color: var(--panel-heading-bg) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .panel-primary>.panel-heading {
+  background-color: #224f92 !important;
+  border-color: #1b4175 !important;
+}
+
+.dark-theme .panel-primary {
+  border-color: #1b4175 !important;
+}
+
+.dark-theme .form-control,
+.dark-theme .input-group-addon,
+.dark-theme select.form-control {
+  background-color: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .form-control:focus,
+.dark-theme select.form-control:focus {
+  background-color: var(--input-bg) !important;
+  color: var(--text) !important;
+  border-color: #555555 !important;
+}
+
+.dark-theme .table,
+.dark-theme .table>thead>tr>th,
+.dark-theme .table>tbody>tr>td {
+  background-color: transparent !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.dark-theme .table>thead>tr>th {
+  background-color: #1f1f1f !important;
+}
+
+.dark-theme .table>tbody>tr>td {
+  background-color: var(--panel-bg) !important;
+}
+
+.dark-theme .btn-primary {
+  background-color: var(--btn-primary-bg) !important;
+  border-color: var(--btn-primary-border) !important;
+}
+
+.dark-theme .btn-default {
+  background-color: #2a2a2a !important;
+  border-color: #333333 !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .page-header {
+  border-bottom-color: #333333 !important;
+  color: var(--text) !important;
+}
+
+.dark-theme .breadcrumb>li>a,
+.dark-theme .breadcrumb>.active {
+  color: var(--text) !important;
+}
+
+.dark-theme .fa {
+  color: var(--text) !important;
+}

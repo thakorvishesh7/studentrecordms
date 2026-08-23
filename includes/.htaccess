@@ -1,0 +1,7 @@
+# These files are meant to be included by PHP, not opened directly over HTTP.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>
